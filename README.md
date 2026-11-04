@@ -66,6 +66,8 @@ https://schoolsuscks.vercel.app/
 
 https://kwazyonlylink.vercel.app/
 
+https://gointerstellar.app/
+
 
 https://kwazydabest.vercel.app/
 
